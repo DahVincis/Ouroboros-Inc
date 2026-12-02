@@ -9,7 +9,7 @@
 <body>
 <main>
   <h1>Tusky Privacy Policy</h1>
-  <p class="meta">Effective October 23, 2026</p>
+  <p class="meta">Effective October 23, 2026 · Last updated: December 2, 2026</p>
 
   <p>Tusky is a personal finance app made by <a href="https://studiosouroboros.com/">Ouroboros Studios</a>. This page explains what Tusky
   collects, why, who else handles it, and how to delete it. We do not sell your data, and Tusky
@@ -68,6 +68,57 @@
   exact amount; each contribution is keyed by a one-way code, so we can delete yours but not trace
   it back to you. A category is served from the pool only when at least three people agree. Turning
   the switch off deletes everything you shared.</p>
+
+  <h2 id="connected-ai-apps">Connected AI apps (Claude, ChatGPT, Grok, Gemini and others)</h2>
+  <p>You can choose to connect Tusky to an AI assistant, such as Claude, ChatGPT, Grok or Gemini, or to
+  another app that supports the Model Context Protocol (MCP). This is off until you set it up, and it
+  is available on plans that include it.</p>
+  <p><strong>What the AI app can access.</strong> After you sign in to Tusky and approve the connection,
+  the AI app can <strong>read</strong> the data your Tusky plan shows you in the Tusky app:</p>
+  <ul>
+    <li>account names, types, masks (last 4 digits) and balances;</li>
+    <li>transactions, including merchant, description, amount, date, category and which herd member it
+      belongs to;</li>
+    <li>budgets, recurring bills and income, categories, and balance history;</li>
+    <li>your herd's name and members' display names.</li>
+  </ul>
+  <p>It covers the accounts your herd members share with the herd, unless a member turns off "Let herd
+  mates' AIs see my shared accounts". <strong>Private accounts are never included.</strong> History is
+  limited to your plan's history window.</p>
+  <p><strong>What it cannot access.</strong> The AI app can't move money, change your data, see your bank
+  sign-in details or full account numbers, or see your Tusky password. Tusky never shares your bank
+  credentials with anyone.</p>
+  <p><strong>How it works.</strong> Tusky gives the AI app a token that only works with Tusky's connector
+  and can be revoked at any time. We store only a one-way hash of each token. Tokens expire: access tokens
+  after one hour, and a connection after 90 days without use (365 days at most) or 30 days after your
+  plan stops including AI apps.</p>
+  <p><strong>What we keep.</strong> For each connection we keep the app's name, when you connected it,
+  when it was last used, and a log of requests (time, tool name and result, without your data or the AI's
+  questions) for 90 days. We use these to show you activity in Settings → Connected AI, to enforce rate
+  limits, and to detect misuse.</p>
+  <p><strong>What the AI provider does with your data.</strong> When the AI app reads your Tusky data,
+  that data is sent to the AI provider and handled under <strong>their</strong> privacy policy and your
+  settings with them (for example, whether chats are used to train models or are kept in history). Tusky
+  doesn't control that. Please review the provider's policy before connecting.</p>
+  <p><strong>Your choices.</strong> You can disconnect any AI app at any time in the Tusky app
+  (Settings → Connected AI) or from the AI app's own settings. Settings → Connected AI shows each AI app
+  you've connected, when you connected it and when it was last used. We'll send you a notification each
+  time a new AI app connects. Deleting your Tusky account deletes all connections and tokens.</p>
+  <p><strong>Herd members.</strong> If you're in a herd, a herd mate's AI app may read the accounts you
+  share with the herd, as the herd mate can in Tusky. Your private accounts are never included.</p>
+  <ul>
+    <li><strong>One-time notice.</strong> The first time a herd mate connects an AI app, we send you a
+      one-time notification saying who connected and that their AI can read the accounts you share with
+      the herd. You get it once per herd, not for every connection.</li>
+    <li><strong>See who has access.</strong> Settings → Connected AI has a "Herd AI access" section. It
+      lists each herd mate whose connected AI apps can read accounts you share, with the app names and
+      when they connected and last used it. It never shows their tokens or what they asked.</li>
+    <li><strong>Opt out.</strong> In the same section you can turn off "Let herd mates' AIs see my shared
+      accounts" at any time. When it's off, no herd mate's AI app can read your accounts.</li>
+    <li><strong>What herd mates see about you.</strong> If you connect an AI app, your herd mates can see
+      your display name, the app's name, and when you connected it and last used it. They don't see your
+      tokens, your questions or the AI's answers.</li>
+  </ul>
 
   <h2>On your device</h2>
   <p>Your sign-in is stored in your phone's secure keystore. Tusky uses no advertising or tracking
